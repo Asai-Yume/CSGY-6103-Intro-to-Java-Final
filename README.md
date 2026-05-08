@@ -8,6 +8,8 @@ This project implements a networked multiplayer Tic-Tac-Toe game in Java. It mat
 
 The server is authoritative: clients request actions, but the server validates login state, matchmaking, turn order, occupied cells, win/tie state, disconnect forfeits, duplicate-login prevention, and database updates.
 
+[demo video](https://drive.google.com/file/d/1sBDklx54uSQNEArGtqy6LAFFFAu6qc0K/view?usp=drive_link)
+
 ## Project Structure
 The repository will only contain files in `src/`.
 
